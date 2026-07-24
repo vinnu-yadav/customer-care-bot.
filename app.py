@@ -7,8 +7,7 @@ st.set_page_config(page_title="Customer Care", page_icon="💬")
 st.title("💬 Our Support Chat")
 
 # ---- Get API key (we'll set this later) ----
-openai.api_key = os.environ.get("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")
-
+openai.api_key = os.environ.get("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")
 # ---- System prompt – EDIT THIS WITH YOUR OWN INFO ----
 SYSTEM_PROMPT = """
 You are a helpful customer support agent for "Acme Corp".
