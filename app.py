@@ -7,7 +7,7 @@ st.set_page_config(page_title="Customer Care", page_icon="💬")
 st.title("💬 Our Support Chat")
 
 # ---- Get API key (we'll set this later) ----
-openai.api_key = os.environ.get("OPENAI_API_KEY")
+openai.api_key = os.environ.get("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")
 
 # ---- System prompt – EDIT THIS WITH YOUR OWN INFO ----
 SYSTEM_PROMPT = """
